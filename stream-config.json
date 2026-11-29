@@ -11,16 +11,6 @@
       "img": ""
     },
     {
-      "id": "ch_1795953997304",
-      "badge": "STN",
-      "name": "Stream Image",
-      "sub": "STN",
-      "type": "live",
-      "url": "https://streamnetworksite.streamcenter207.workers.dev/",
-      "rawUrl": "https://streamnetworksite.streamcenter207.workers.dev/",
-      "img": ""
-    },
-    {
       "id": "ch_1795954034328",
       "badge": "STN",
       "name": "STREAM NETWORK",
@@ -28,6 +18,16 @@
       "type": "live",
       "url": "https://streamnetworksite.streamcenter207.workers.dev/1",
       "rawUrl": "https://streamnetworksite.streamcenter207.workers.dev/1",
+      "img": ""
+    },
+    {
+      "id": "ch_1795953997304",
+      "badge": "STN",
+      "name": "Stream Image",
+      "sub": "STN",
+      "type": "live",
+      "url": "https://streamnetworksite.streamcenter207.workers.dev/",
+      "rawUrl": "https://streamnetworksite.streamcenter207.workers.dev/",
       "img": ""
     }
   ],
