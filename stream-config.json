@@ -1,16 +1,6 @@
 {
   "channels": [
     {
-      "id": "ch_1794502862481",
-      "badge": "YT",
-      "name": "The Good Life Radio • 24/7 Live Radio | Best Relax House, Chillout, Study, Running, Gym, Happy Music",
-      "sub": "The Good Life Radio x Sensual Musique",
-      "type": "yt",
-      "url": "https://www.youtube.com/embed/36YnV9STBqc?autoplay=1&controls=1&rel=0",
-      "rawUrl": "https://www.youtube.com/watch?v=36YnV9STBqc",
-      "img": ""
-    },
-    {
       "id": "ch_1795954034328",
       "badge": "STN",
       "name": "STREAM NETWORK",
@@ -18,6 +8,16 @@
       "type": "live",
       "url": "https://streamnetworksite.streamcenter207.workers.dev/1",
       "rawUrl": "https://streamnetworksite.streamcenter207.workers.dev/1",
+      "img": ""
+    },
+    {
+      "id": "ch_1794502862481",
+      "badge": "YT",
+      "name": "The Good Life Radio • 24/7 Live Radio | Best Relax House, Chillout, Study, Running, Gym, Happy Music",
+      "sub": "The Good Life Radio x Sensual Musique",
+      "type": "yt",
+      "url": "https://www.youtube.com/embed/36YnV9STBqc?autoplay=1&controls=1&rel=0",
+      "rawUrl": "https://www.youtube.com/watch?v=36YnV9STBqc",
       "img": ""
     },
     {
