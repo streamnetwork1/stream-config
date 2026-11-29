@@ -19,6 +19,16 @@
       "url": "https://streamnetworksite.streamcenter207.workers.dev/",
       "rawUrl": "https://streamnetworksite.streamcenter207.workers.dev/",
       "img": ""
+    },
+    {
+      "id": "ch_1795954034328",
+      "badge": "STN",
+      "name": "STREAM NETWORK",
+      "sub": "STN",
+      "type": "live",
+      "url": "https://streamnetworksite.streamcenter207.workers.dev/1",
+      "rawUrl": "https://streamnetworksite.streamcenter207.workers.dev/1",
+      "img": ""
     }
   ],
   "notifications": [],
