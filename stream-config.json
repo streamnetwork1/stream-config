@@ -9,6 +9,16 @@
       "url": "https://www.youtube.com/embed/36YnV9STBqc?autoplay=1&controls=1&rel=0",
       "rawUrl": "https://www.youtube.com/watch?v=36YnV9STBqc",
       "img": ""
+    },
+    {
+      "id": "ch_1795953997304",
+      "badge": "STN",
+      "name": "Stream Image",
+      "sub": "STN",
+      "type": "live",
+      "url": "https://streamnetworksite.streamcenter207.workers.dev/",
+      "rawUrl": "https://streamnetworksite.streamcenter207.workers.dev/",
+      "img": ""
     }
   ],
   "notifications": [],
