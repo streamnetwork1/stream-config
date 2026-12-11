@@ -82,7 +82,7 @@
     "label": "Auto"
   },
   "playerSandbox": {
-    "enabled": true
+    "enabled": false
   },
   "siteSandbox": {
     "enabled": false
