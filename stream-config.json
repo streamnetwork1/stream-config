@@ -31,7 +31,14 @@
       "img": ""
     }
   ],
-  "notifications": [],
+  "notifications": [
+    {
+      "id": "n_1798742673156",
+      "title": "HAPPY NEW YEAR",
+      "body": "Happy new year! May 2027 be a full year of joy, success, love!",
+      "ts": 1798742673156
+    }
+  ],
   "system": {
     "enabled": true,
     "name": "SYSTEM",
